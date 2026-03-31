@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Grid: CSS vs Tailwind</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="17.18.grid-tailwind.css">
+</head>
+
+<body class="p-8 space-y-8 bg-gray-50 text-gray-800 font-sans">
+
+    <!-- 1. CSS PURO -->
+    <h2 class="text-xl font-bold">1. Grid con CSS Puro</h2>
+
+    <div class="grid-css-puro">
+        <div class="caja-doble">CSS Puro (2 col)</div>
+        <div class="caja-normal">CSS Puro (1 col)</div>
+        <div class="caja-normal">CSS Puro (1 col)</div>
+        <div class="caja-doble">CSS Puro (2 col)</div>
+    </div>
+
+    <hr class="border-gray-300">
+
+    <!-- 2. TAILWIND -->
+    <h2 class="text-xl font-bold">2. Mismo Grid con Tailwind</h2>
+
+    <div class="grid grid-cols-3 gap-4">
+
+        <div class="col-span-2 bg-red-500 text-white p-4 rounded-lg min-h-[80px] flex items-center">
+            Tailwind (col-span-2)
+        </div>
+
+        <div class="bg-blue-500 text-white p-4 rounded-lg min-h-[80px] flex items-center">
+            Tailwind (1 col)
+        </div>
+
+        <div class="bg-blue-500 text-white p-4 rounded-lg min-h-[80px] flex items-center">
+            Tailwind (1 col)
+        </div>
+
+        <div class="col-span-2 bg-red-500 text-white p-4 rounded-lg min-h-[80px] flex items-center">
+            Tailwind (col-span-2)
+        </div>
+
+    </div>
+
+    <hr class="border-gray-300">
+
+
+
+</body>
+
+</html>

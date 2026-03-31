@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tailwind Responsive</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="21.tailwind-responsive.css">
+</head>
+<body class="p-8 space-y-8 bg-gray-50 text-gray-800 font-sans">
+
+    <!-- 1. EJEMPLO CON CSS PURO -->
+    <h2 class="text-xl font-bold">1. CSS Puro (@media min-width)</h2>
+    
+    <div class="caja-css-puro">
+        CSS Puro (Cambia la ventana para ver los colores)
+    </div>
+
+    <hr class="border-gray-300">
+
+    <!-- 2. EJEMPLO CON TAILWIND -->
+    <h2 class="text-xl font-bold">2. Tailwind (Prefijos sm:, md:, lg:, etc.)</h2>
+
+    <div class="p-5 text-center text-white rounded-lg transition-all duration-300
+                bg-slate-400 
+                sm:bg-red-500 
+                md:bg-amber-500 
+                lg:bg-emerald-500 
+                xl:bg-blue-500 
+                2xl:bg-violet-500">
+        Tailwind Puro (Hace exactamente lo mismo)
+    </div>
+
+    <hr class="border-gray-300">
+
+    <!-- 3. TABLA RESUMIDA -->
+    <h2 class="text-xl font-bold text-center">3. Breakpoints</h2>
+    
+    <div class="grid grid-cols-3 gap-1 max-w-xl mx-auto text-sm font-mono text-center">
+        
+        <!-- Cabeceras -->
+        <div class="bg-gray-800 text-white p-2">Prefijo</div>
+        <div class="bg-gray-800 text-white p-2">Ancho (Px)</div>
+        <div class="bg-gray-800 text-white p-2">CSS Equivalente</div>
+        
+        <!-- sm -->
+        <div class="bg-red-100 p-2">sm:</div>
+        <div class="bg-gray-100 p-2">640px</div>
+        <div class="bg-gray-200 p-2">min-width: 640px</div>
+        
+        <!-- md -->
+        <div class="bg-amber-100 p-2">md:</div>
+        <div class="bg-gray-100 p-2">768px</div>
+        <div class="bg-gray-200 p-2">min-width: 768px</div>
+        
+        <!-- lg -->
+        <div class="bg-emerald-100 p-2">lg:</div>
+        <div class="bg-gray-100 p-2">1024px</div>
+        <div class="bg-gray-200 p-2">min-width: 1024px</div>
+        
+        <!-- xl -->
+        <div class="bg-blue-100 p-2">xl:</div>
+        <div class="bg-gray-100 p-2">1280px</div>
+        <div class="bg-gray-200 p-2">min-width: 1280px</div>
+        
+        <!-- 2xl -->
+        <div class="bg-violet-100 p-2">2xl:</div>
+        <div class="bg-gray-100 p-2">1536px</div>
+        <div class="bg-gray-200 p-2">min-width: 1536px</div>
+        
+    </div>
+
+</body>
+</html>

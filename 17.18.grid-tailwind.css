@@ -1,0 +1,26 @@
+.grid-css-puro {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.caja-doble {
+    grid-column: span 2;
+    background-color: #ef4444; 
+    color: white;
+    padding: 16px;
+    border-radius: 8px;
+    min-height: 80px;
+    display: flex;
+    align-items: center;
+}
+
+.caja-normal {
+    background-color: #3b82f6; 
+    color: white;
+    padding: 16px;
+    border-radius: 8px;
+    min-height: 80px;
+    display: flex;
+    align-items: center;
+}

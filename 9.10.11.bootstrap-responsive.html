@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Responsive</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="9.10.11.bootstrap-responsive.css">
+</head>
+<body class="p-5">
+
+    <!-- 1. CSS PURO -->
+    <h3 class="mb-4">1. Responsive con CSS Puro (@media)</h3>
+    <div class="cajas-media mb-5">
+        Cambia el tamaño tu ventana para verme cambiar
+    </div>
+
+    <!-- 2. BOOTSTRAP VISIBILIDAD -->
+    <h3 class="mb-4">2. Ocultar / Mostrar (Bootstrap d-*)</h3>
+    
+    <div class="p-3 bg-danger text-white d-block d-sm-none">
+        Móvil XS (d-block d-sm-none)
+    </div>
+    
+    <div class="p-3 bg-warning text-dark d-none d-sm-block d-md-none">
+        Móvil SM (d-none d-sm-block d-md-none)
+    </div>
+    
+    <div class="p-3 bg-info text-dark d-none d-md-block d-lg-none">
+        Tablet MD (d-none d-md-block d-lg-none)
+    </div>
+    
+    <div class="p-3 bg-primary text-white d-none d-lg-block">
+        Escritorio LG+ (d-none d-lg-block)
+    </div>
+
+    <!-- 3. BOOTSTRAP GRID RESPONSIVE -->
+    <h3 class="mt-5 mb-4">3. Columnas Grid Responsivas</h3>
+    
+    <div class="row text-center">
+        
+        <div class="col-12 col-md-6 col-lg-4 p-3 bg-secondary text-white border">
+            Columna A
+        </div>
+        
+        <div class="col-12 col-md-6 col-lg-4 p-3 bg-secondary text-white border">
+            Columna B
+        </div>
+        
+        <div class="col-12 col-md-12 col-lg-4 p-3 bg-secondary text-white border">
+            Columna C
+        </div>
+        
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+</body>
+</html>

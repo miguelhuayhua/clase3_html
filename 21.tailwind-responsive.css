@@ -1,0 +1,43 @@
+.caja-css-puro {
+    background-color: #94a3b8; /* Base para móvil */
+    padding: 20px;
+    color: white;
+    text-align: center;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+/* Equivalente a sm: */
+@media (min-width: 640px) {
+    .caja-css-puro {
+        background-color: #ef4444; /* Rojo */
+    }
+}
+
+/* Equivalente a md: */
+@media (min-width: 768px) {
+    .caja-css-puro {
+        background-color: #f59e0b; /* Naranja */
+    }
+}
+
+/* Equivalente a lg: */
+@media (min-width: 1024px) {
+    .caja-css-puro {
+        background-color: #10b981; /* Verde */
+    }
+}
+
+/* Equivalente a xl: */
+@media (min-width: 1280px) {
+    .caja-css-puro {
+        background-color: #3b82f6; /* Azul */
+    }
+}
+
+/* Equivalente a 2xl: */
+@media (min-width: 1536px) {
+    .caja-css-puro {
+        background-color: #8b5cf6; /* Morado */
+    }
+}

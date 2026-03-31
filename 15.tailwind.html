@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tailwind General</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="p-10 space-y-10 bg-gray-100 text-gray-800">
+
+    <!-- 1. Espaciado -->
+    <div class="p-8 m-6 bg-white outline outline-1 outline-gray-300">
+        
+        Espaciado p-8 (padding interno) y m-6 (margin externo)
+        
+    </div>
+
+    <!-- 2. Colores -->
+    <div class="bg-blue-600 text-white p-6">
+        
+        Colores bg-blue-600 (fondo azul) y text-white (texto blanco)
+        
+    </div>
+
+    <!-- 3. Tamaños de Fuente -->
+    <div class="bg-white p-6 outline outline-1 outline-gray-300 space-y-4">
+        
+        <p class="text-xs">
+            Tamaño text-xs
+        </p>
+        
+        <p class="text-lg">
+            Tamaño text-lg
+        </p>
+        
+        <p class="text-4xl">
+            Tamaño text-4xl
+        </p>
+        
+    </div>
+
+    <!-- 4. Bordes -->
+    <div class="border-4 border-green-500 rounded-3xl p-6 bg-white">
+        
+        Bordes border-4, color border-green-500 y redondeado rounded-3xl
+        
+    </div>
+
+    <!-- 5. Textos en General -->
+    <div class="bg-white p-6 outline outline-1 outline-gray-300 space-y-4">
+        
+        <p class="font-sans font-bold">
+            Fuente font-sans en negrita font-bold
+        </p>
+        
+        <p class="font-serif italic text-right">
+            Fuente font-serif cursiva italic alineada text-right
+        </p>
+        
+        <p class="font-mono tracking-widest text-center">
+            Fuente font-mono espaciado tracking-widest centrado
+        </p>
+        
+    </div>
+
+    <!-- 6. Sombras -->
+    <div class="shadow-2xl shadow-blue-500/40 p-10 bg-white">
+        
+        Sombras shadow-2xl con color especificado shadow-blue-500/40
+        
+    </div>
+
+</body>
+</html>

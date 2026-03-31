@@ -1,0 +1,32 @@
+.cajas-media {
+    padding: 20px;
+    font-size: 1.2rem;
+    color: white;
+    text-align: center;
+    border-radius: 8px;
+    transition: all 0.3s;
+    background-color: #0d6efd; /* Azul por defecto / Desktop */
+}
+
+/* Tablet Horizontal */
+@media screen and (max-width: 1024px) {
+    .cajas-media {
+        background-color: #198754; /* Verde */
+    }
+}
+
+/* Tablet Vertical / Modos medianos */
+@media screen and (max-width: 768px) {
+    .cajas-media {
+        background-color: #ffc107; /* Amarillo */
+        color: black;
+    }
+}
+
+/* Móvil */
+@media screen and (max-width: 480px) {
+    .cajas-media {
+        background-color: #dc3545; /* Rojo */
+        color: white;
+    }
+}
